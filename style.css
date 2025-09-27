@@ -1,0 +1,364 @@
+
+
+/* --- Estilos Gerais (Base para a Página) --- */
+body {
+  font-family: 'Lato', sans-serif;
+  color: #444444; /* Cinza Escuro (Texto) */
+  margin: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* --- Estilos do Bloco Herói --- */
+.hero-home {
+  position: relative; /* Necessário para sobrepor o conteúdo */
+  color: white;
+  min-height: 80vh; /* Ocupa 80% da altura da tela */
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding: 60px 0;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('FOTO-hero-dra-vanessa.jpg');
+  background-size: cover;
+  background-position: center 29%;
+  z-index: 1;
+}
+
+
+.hero-background::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Sobreposição escura para dar legibilidade ao texto */
+  background-color: rgba(40, 20, 25, 0.6); 
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2; /* Garante que o conteúdo fique sobre o fundo */
+  width: 100%;
+}
+/* ===== NOVO TRECHO DE CÓDIGO ABAIXO ===== */
+.hero-content .hero-kicker {
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  font-weight: 400; /* Peso de fonte normal */
+  color: #FFFFFF;
+  text-transform: uppercase; /* Deixa o texto em maiúsculas */
+  letter-spacing: 2px; /* Aumenta o espaçamento entre as letras */
+  margin: 0 0 15px; /* Margem inferior para separar do título */
+  opacity: 0.8; /* Levemente transparente para não competir com o H1 */
+}
+/* ===== FIM DO NOVO TRECHO ===== */
+
+.hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #FFFFFF;
+  max-width: 800px; /* Limita a largura do título */
+  margin: 0 auto 20px;
+}
+
+.hero-content .subtitle {
+  font-family: 'Lato', sans-serif;
+  font-size: 22px;
+  line-height: 1.6;
+  max-width: 650px;
+  margin: 0 auto 40px;
+  opacity: 0.95;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px; /* Espaço entre os botões */
+  flex-wrap: wrap; /* Permite que os botões quebrem a linha em telas pequenas */
+}
+
+.btn {
+  display: inline-block;
+  font-family: 'Lato', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 15px 35px;
+  border-radius: 50px; /* Bordas totalmente arredondadas */
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+/* Botão Principal (Vinho) */
+.btn.btn-primary {
+  background-color: #5A2430; /* Vinho institucional */
+  color: #FFFFFF;
+
+}
+
+.btn.btn-primary:hover {
+  background-color: #491d26; /* Tom mais escuro do vinho */
+  transform: translateY(-2px);
+
+}
+
+/* Botão Secundário (Contorno) */
+.btn.btn-secondary {
+  background-color: transparent;
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+.btn.btn-secondary:hover {
+  background-color: #FFFFFF;
+  color: #5A2430; /* Texto cor vinho no hover */
+  transform: translateY(-2px);
+}
+
+/* --- Ajustes para Telas Menores (Mobile) --- */
+@media (max-width: 768px) {
+  .hero-home {
+    min-height: 70vh;
+  }
+  .hero-content h1 {
+    font-size: 36px;
+  }
+  .hero-content .subtitle {
+    font-size: 18px;
+  }
+  .cta-buttons {
+    flex-direction: column; /* Botões um abaixo do outro */
+    align-items: center;
+  }
+  .btn {
+    width: 100%;
+    max-width: 300px; /* Largura máxima para os botões */
+  }
+}
+
+/* Adicione este trecho para importar as fontes direto no CSS do CodePen */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap' );
+
+
+
+/* --- Estilos do Bloco de Apresentação --- */
+.presentation-block {
+  padding: 80px 0;
+  background-color: #FFFFFF; /* Fundo Branco */
+}
+
+.presentation-block .grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Duas colunas de larguras iguais */
+  gap: 60px; /* Espaço entre as colunas */
+  align-items: center;
+}
+
+.presentation-block .image-column img {
+  width: 100%;
+  height: auto;
+  border-radius: 18px; /* Bordas arredondadas na imagem */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+.presentation-block .text-column .kicker {
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #5A2430; /* Vinho Institucional */
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+.presentation-block .text-column h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  color: #333333; /* Preto Suave */
+  line-height: 1.3;
+  margin: 0 0 25px;
+}
+
+.presentation-block .text-column p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.presentation-block .text-column .btn-link {
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #5A2430; /* Vinho Institucional */
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.presentation-block .text-column .btn-link:hover {
+  filter: brightness(0.8); /* Escurece o link no hover */
+  text-decoration: underline;
+}
+
+/* --- Ajustes para Telas Menores (Mobile) --- */
+@media (max-width: 900px) {
+  .presentation-block .grid-container {
+    grid-template-columns: 1fr; /* Coluna única */
+    gap: 40px;
+  }
+  .presentation-block .text-column {
+    text-align: center; /* Centraliza o texto no mobile */
+  }
+  .presentation-block .text-column h2 {
+    font-size: 34px;
+  }
+  /* --- Estilos do Bloco de Serviços --- */
+.services-block {
+  padding: 80px 0;
+  background-color: #F2F2F2; /* Cinza Claro Neutro */
+}
+
+.section-header {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 60px;
+}
+
+.section-header .kicker {
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #5A2430; /* Vinho Institucional */
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+.section-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  color: #333333; /* Preto Suave */
+  line-height: 1.3;
+  margin: 0 0 20px;
+}
+
+.section-header p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #444444;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Grid responsivo */
+  gap: 30px;
+}
+
+.service-card {
+  background-color: #FFFFFF;
+  border-radius: 18px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 8px 28px rgba(0,0,0,.04);
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0,0,0,.08);
+}
+
+.service-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  color: #5A2430; /* Vinho Institucional */
+  margin: 0 0 15px;
+}
+
+.service-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  color: #444444;
+}
+
+.service-card .btn-link {
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #5A2430;
+  text-decoration: none;
+}
+
+.service-card .btn-link:hover {
+  text-decoration: underline;
+}
+
+/* --- Ajustes para Telas Menores (Mobile) --- */
+@media (max-width: 768px) {
+  .section-header h2 {
+    font-size: 34px;
+  }
+}
+/* --- Estilos do Bloco de Depoimentos --- */
+.testimonials-block {
+  padding: 80px 0;
+  background-color: #FFFFFF; /* Fundo Branco */
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Grid responsivo */
+  gap: 30px;
+}
+
+.testimonial-card {
+  background-color: #F2F2F2; /* Fundo Cinza Claro Neutro */
+  border-radius: 18px;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-left: 5px solid #5A2430; /* Detalhe em Vinho */
+}
+
+.testimonial-card::before {
+  content: '“'; /* Aspas de citação */
+  font-family: 'Playfair Display', serif;
+  font-size: 80px;
+  color: #5A2430;
+  line-height: 0.5;
+  opacity: 0.2;
+  margin-bottom: 10px;
+}
+
+.testimonial-card .testimonial-text {
+  font-family: 'Lato', sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #444444;
+  margin-bottom: 25px;
+  flex-grow: 1; /* Faz o texto ocupar o espaço disponível */
+}
+
+.testimonial-card .testimonial-author {
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #5A2430; /* Vinho Institucional */
+  text-align: right;
+}
