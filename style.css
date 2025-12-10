@@ -1,364 +1,566 @@
+:root {
+  --purple: #6c4af2;
+  --purple-dark: #4a2fc4;
+  --peach: #f7ede2;
+  --sand: #f3f0ff;
+  --slate: #2b2b38;
+  --text: #444653;
+  --border: #e7e4f6;
+  --white: #ffffff;
+}
 
+* {
+  box-sizing: border-box;
+}
 
-/* --- Estilos Gerais (Base para a Página) --- */
 body {
-  font-family: 'Lato', sans-serif;
-  color: #444444; /* Cinza Escuro (Texto) */
   margin: 0;
+  font-family: 'Lato', sans-serif;
+  color: var(--text);
+  background: #fcfbff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
 }
 
 .container {
-  max-width: 1200px;
+  width: min(1180px, 92%);
   margin: 0 auto;
-  padding: 0 20px;
 }
 
-/* --- Estilos do Bloco Herói --- */
-.hero-home {
-  position: relative; /* Necessário para sobrepor o conteúdo */
-  color: white;
-  min-height: 80vh; /* Ocupa 80% da altura da tela */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(12px);
+  background: rgba(252, 251, 255, 0.92);
+  border-bottom: 1px solid var(--border);
+}
+
+.topbar-content {
   display: flex;
   align-items: center;
-  text-align: center;
-  padding: 60px 0;
+  justify-content: space-between;
+  padding: 12px 0;
 }
 
-.hero-background {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-image: url('FOTO-hero-dra-vanessa.jpg');
-  background-size: cover;
-  background-position: center 29%;
-  z-index: 1;
+.brand {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  color: var(--purple);
+  font-size: 22px;
 }
 
+.topbar-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-weight: 600;
+  flex-wrap: wrap;
+}
 
-.hero-background::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  /* Sobreposição escura para dar legibilidade ao texto */
-  background-color: rgba(40, 20, 25, 0.6); 
+.topbar a {
+  color: #4d4f62;
+  padding: 6px 8px;
+}
+
+.kicker {
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--purple);
+  margin: 0 0 10px;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--slate);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+  line-height: 1.7;
+}
+
+.hero {
+  background: radial-gradient(circle at 20% 20%, rgba(108, 74, 242, 0.15), transparent 45%),
+              radial-gradient(circle at 80% 0%, rgba(247, 237, 226, 0.4), transparent 40%),
+              linear-gradient(135deg, #fdfbff 0%, #f4f0ff 100%);
+  padding: 80px 0 60px;
 }
 
 .hero-content {
-  position: relative;
-  z-index: 2; /* Garante que o conteúdo fique sobre o fundo */
-  width: 100%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 32px;
+  align-items: stretch;
 }
-/* ===== NOVO TRECHO DE CÓDIGO ABAIXO ===== */
-.hero-content .hero-kicker {
-  font-family: 'Lato', sans-serif;
-  font-size: 16px;
-  font-weight: 400; /* Peso de fonte normal */
-  color: #FFFFFF;
-  text-transform: uppercase; /* Deixa o texto em maiúsculas */
-  letter-spacing: 2px; /* Aumenta o espaçamento entre as letras */
-  margin: 0 0 15px; /* Margem inferior para separar do título */
-  opacity: 0.8; /* Levemente transparente para não competir com o H1 */
-}
-/* ===== FIM DO NOVO TRECHO ===== */
 
-.hero-content h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: 54px;
-  font-weight: 700;
+.hero-text h1 {
+  font-size: clamp(32px, 5vw, 48px);
   line-height: 1.2;
-  color: #FFFFFF;
-  max-width: 800px; /* Limita a largura do título */
-  margin: 0 auto 20px;
+  margin-bottom: 18px;
 }
 
-.hero-content .subtitle {
-  font-family: 'Lato', sans-serif;
-  font-size: 22px;
-  line-height: 1.6;
-  max-width: 650px;
-  margin: 0 auto 40px;
-  opacity: 0.95;
+.subtitle {
+  font-size: 18px;
+  color: #55586a;
+  margin-bottom: 24px;
 }
 
-.cta-buttons {
+.cta-group {
   display: flex;
-  justify-content: center;
-  gap: 15px; /* Espaço entre os botões */
-  flex-wrap: wrap; /* Permite que os botões quebrem a linha em telas pequenas */
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
 }
 
 .btn {
-  display: inline-block;
-  font-family: 'Lato', sans-serif;
-  font-size: 18px;
-  font-weight: 700;
-  text-decoration: none;
-  padding: 15px 35px;
-  border-radius: 50px; /* Bordas totalmente arredondadas */
-  border: 2px solid transparent;
-  transition: all 0.3s ease;
-}
-
-/* Botão Principal (Vinho) */
-.btn.btn-primary {
-  background-color: #5A2430; /* Vinho institucional */
-  color: #FFFFFF;
-
-}
-
-.btn.btn-primary:hover {
-  background-color: #491d26; /* Tom mais escuro do vinho */
-  transform: translateY(-2px);
-
-}
-
-/* Botão Secundário (Contorno) */
-.btn.btn-secondary {
-  background-color: transparent;
-  color: #FFFFFF;
-  border-color: #FFFFFF;
-}
-
-.btn.btn-secondary:hover {
-  background-color: #FFFFFF;
-  color: #5A2430; /* Texto cor vinho no hover */
-  transform: translateY(-2px);
-}
-
-/* --- Ajustes para Telas Menores (Mobile) --- */
-@media (max-width: 768px) {
-  .hero-home {
-    min-height: 70vh;
-  }
-  .hero-content h1 {
-    font-size: 36px;
-  }
-  .hero-content .subtitle {
-    font-size: 18px;
-  }
-  .cta-buttons {
-    flex-direction: column; /* Botões um abaixo do outro */
-    align-items: center;
-  }
-  .btn {
-    width: 100%;
-    max-width: 300px; /* Largura máxima para os botões */
-  }
-}
-
-/* Adicione este trecho para importar as fontes direto no CSS do CodePen */
-@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap' );
-
-
-
-/* --- Estilos do Bloco de Apresentação --- */
-.presentation-block {
-  padding: 80px 0;
-  background-color: #FFFFFF; /* Fundo Branco */
-}
-
-.presentation-block .grid-container {
-  display: grid;
-  grid-template-columns: 1fr 1fr; /* Duas colunas de larguras iguais */
-  gap: 60px; /* Espaço entre as colunas */
+  display: inline-flex;
   align-items: center;
-}
-
-.presentation-block .image-column img {
-  width: 100%;
-  height: auto;
-  border-radius: 18px; /* Bordas arredondadas na imagem */
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
-}
-
-.presentation-block .text-column .kicker {
-  font-family: 'Lato', sans-serif;
-  font-size: 14px;
+  justify-content: center;
+  padding: 14px 22px;
+  border-radius: 12px;
   font-weight: 700;
-  color: #5A2430; /* Vinho Institucional */
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  margin-bottom: 15px;
-}
-
-.presentation-block .text-column h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 42px;
-  color: #333333; /* Preto Suave */
-  line-height: 1.3;
-  margin: 0 0 25px;
-}
-
-.presentation-block .text-column p {
-  font-size: 18px;
-  line-height: 1.7;
-  margin-bottom: 20px;
-}
-
-.presentation-block .text-column .btn-link {
-  font-family: 'Lato', sans-serif;
-  font-size: 16px;
-  font-weight: 700;
-  color: #5A2430; /* Vinho Institucional */
   text-decoration: none;
-  transition: all 0.3s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  border: 2px solid transparent;
 }
 
-.presentation-block .text-column .btn-link:hover {
-  filter: brightness(0.8); /* Escurece o link no hover */
-  text-decoration: underline;
+.btn.small {
+  padding: 10px 14px;
+  font-size: 14px;
 }
 
-/* --- Ajustes para Telas Menores (Mobile) --- */
-@media (max-width: 900px) {
-  .presentation-block .grid-container {
-    grid-template-columns: 1fr; /* Coluna única */
-    gap: 40px;
-  }
-  .presentation-block .text-column {
-    text-align: center; /* Centraliza o texto no mobile */
-  }
-  .presentation-block .text-column h2 {
-    font-size: 34px;
-  }
-  /* --- Estilos do Bloco de Serviços --- */
-.services-block {
+.btn-primary {
+  background: var(--purple);
+  color: var(--white);
+  box-shadow: 0 10px 30px rgba(108, 74, 242, 0.25);
+}
+
+.btn-primary:hover {
+  background: var(--purple-dark);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--purple);
+  border-color: var(--purple);
+}
+
+.btn-outline:hover {
+  background: var(--purple);
+  color: var(--white);
+}
+
+.hero-badges {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.hero-badges span {
+  background: var(--sand);
+  color: #5b5c71;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  border: 1px solid var(--border);
+}
+
+.hero-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 20px 55px rgba(0,0,0,0.05);
+  align-self: center;
+}
+
+.card-title {
+  font-weight: 700;
+  color: var(--slate);
+  margin-bottom: 12px;
+}
+
+.timeline {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.timeline li {
+  padding: 12px;
+  border-radius: 12px;
+  background: #f9f8ff;
+  border: 1px dashed var(--border);
+  font-size: 15px;
+}
+
+.timeline span {
+  display: block;
+  font-weight: 700;
+  color: var(--purple);
+  margin-bottom: 4px;
+}
+
+.mini-cta {
+  background: var(--peach);
+  color: #7a4d25;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.section {
   padding: 80px 0;
-  background-color: #F2F2F2; /* Cinza Claro Neutro */
+}
+
+.section.highlight {
+  background: var(--sand);
 }
 
 .section-header {
   text-align: center;
-  max-width: 750px;
-  margin: 0 auto 60px;
+  max-width: 720px;
+  margin: 0 auto 40px;
 }
 
-.section-header .kicker {
-  font-family: 'Lato', sans-serif;
-  font-size: 14px;
-  font-weight: 700;
-  color: #5A2430; /* Vinho Institucional */
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  margin-bottom: 15px;
+.section-subtitle {
+  color: #585b70;
+  margin-top: 12px;
 }
 
-.section-header h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 42px;
-  color: #333333; /* Preto Suave */
-  line-height: 1.3;
-  margin: 0 0 20px;
-}
-
-.section-header p {
-  font-size: 18px;
-  line-height: 1.7;
-  color: #444444;
-}
-
-.services-grid {
+.grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Grid responsivo */
-  gap: 30px;
+  gap: 20px;
 }
 
-.service-card {
-  background-color: #FFFFFF;
-  border-radius: 18px;
-  padding: 40px;
-  text-align: center;
-  box-shadow: 0 8px 28px rgba(0,0,0,.04);
-  transition: all 0.3s ease;
+.grid.two {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
 }
 
-.service-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 12px 35px rgba(0,0,0,.08);
+.grid.three {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
 }
 
-.service-card h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 26px;
-  color: #5A2430; /* Vinho Institucional */
-  margin: 0 0 15px;
+.grid.three.steps {
+  align-items: stretch;
 }
 
-.service-card p {
-  font-size: 16px;
-  line-height: 1.6;
-  margin-bottom: 25px;
-  color: #444444;
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.04);
 }
 
-.service-card .btn-link {
-  font-family: 'Lato', sans-serif;
-  font-size: 16px;
+.card.soft {
+  background: #ffffffd9;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.bullet-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 16px;
+  display: grid;
+  gap: 8px;
+}
+
+.bullet-list li {
+  padding-left: 18px;
+  position: relative;
+  color: #55586a;
+}
+
+.bullet-list li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--purple);
+}
+
+.link {
   font-weight: 700;
-  color: #5A2430;
+  color: var(--purple);
   text-decoration: none;
 }
 
-.service-card .btn-link:hover {
+.link:hover {
   text-decoration: underline;
 }
 
-/* --- Ajustes para Telas Menores (Mobile) --- */
-@media (max-width: 768px) {
-  .section-header h2 {
-    font-size: 34px;
+.tag {
+  display: inline-block;
+  background: var(--sand);
+  color: var(--purple);
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 13px;
+  border: 1px solid var(--border);
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.feature {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  align-items: center;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.04);
+}
+
+.icon {
+  font-size: 24px;
+}
+
+.feature h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.feature p {
+  color: #575a6d;
+  font-size: 15px;
+}
+
+.testimonials {
+  background: var(--white);
+}
+
+.testimonial {
+  margin: 0;
+  background: #f8f7ff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  font-size: 16px;
+  color: #4a4d63;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.04);
+}
+
+.testimonial cite {
+  display: block;
+  margin-top: 12px;
+  font-weight: 700;
+  color: var(--purple);
+  font-style: normal;
+}
+
+.cta {
+  background: linear-gradient(135deg, #f4f0ff 0%, #f7ede2 100%);
+}
+
+.cta-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 18px;
+  align-items: center;
+  box-shadow: 0 20px 55px rgba(0,0,0,0.06);
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.steps .step {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+
+.step-number {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--sand);
+  color: var(--purple);
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  border: 1px solid var(--border);
+}
+
+.plans {
+  background: #fdfbff;
+}
+
+.plan-grid {
+  align-items: stretch;
+}
+
+.plan {
+  position: relative;
+  padding-top: 30px;
+}
+
+.plan-badge {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  background: var(--sand);
+  color: var(--purple);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-weight: 700;
+  border: 1px solid var(--border);
+}
+
+.plan-badge.alt {
+  background: var(--purple);
+  color: var(--white);
+  border-color: var(--purple-dark);
+}
+
+.plan-price {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--slate);
+  margin: 6px 0 12px;
+}
+
+.plan-price span {
+  color: #73768a;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.btn.full {
+  width: 100%;
+  justify-content: center;
+}
+
+.faq {
+  background: var(--sand);
+}
+
+.faq-list {
+  display: grid;
+  gap: 14px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+details {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  box-shadow: 0 10px 26px rgba(0,0,0,0.04);
+}
+
+summary {
+  font-weight: 700;
+  cursor: pointer;
+  color: var(--slate);
+  outline: none;
+}
+
+details p {
+  margin-top: 10px;
+  color: #575a6d;
+}
+
+.footer {
+  background: #191926;
+  color: #d5d7e3;
+  padding: 40px 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+.footer-links {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.footer-links a {
+  color: #d5d7e3;
+}
+
+.footer-text {
+  margin-top: 8px;
+  color: #c5c7d4;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar-content {
+    gap: 10px;
+  }
+
+  .topbar-links {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .cta-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .cta-buttons {
+    justify-content: center;
   }
 }
-/* --- Estilos do Bloco de Depoimentos --- */
-.testimonials-block {
-  padding: 80px 0;
-  background-color: #FFFFFF; /* Fundo Branco */
-}
 
-.testimonials-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Grid responsivo */
-  gap: 30px;
-}
+@media (max-width: 600px) {
+  .hero {
+    padding-top: 60px;
+  }
 
-.testimonial-card {
-  background-color: #F2F2F2; /* Fundo Cinza Claro Neutro */
-  border-radius: 18px;
-  padding: 35px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  border-left: 5px solid #5A2430; /* Detalhe em Vinho */
-}
+  .topbar-links {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 
-.testimonial-card::before {
-  content: '“'; /* Aspas de citação */
-  font-family: 'Playfair Display', serif;
-  font-size: 80px;
-  color: #5A2430;
-  line-height: 0.5;
-  opacity: 0.2;
-  margin-bottom: 10px;
-}
+  .hero-card {
+    order: -1;
+  }
 
-.testimonial-card .testimonial-text {
-  font-family: 'Lato', sans-serif;
-  font-size: 17px;
-  line-height: 1.7;
-  color: #444444;
-  margin-bottom: 25px;
-  flex-grow: 1; /* Faz o texto ocupar o espaço disponível */
-}
-
-.testimonial-card .testimonial-author {
-  font-family: 'Lato', sans-serif;
-  font-size: 16px;
-  font-weight: 700;
-  color: #5A2430; /* Vinho Institucional */
-  text-align: right;
+  .cta-group .btn,
+  .cta-buttons .btn {
+    width: 100%;
+  }
 }

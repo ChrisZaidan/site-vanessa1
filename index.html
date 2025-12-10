@@ -2,143 +2,322 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <title>Home - Dra. Vanessa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ninho - Guia para Mães de Primeira Viagem</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 </head>
 <body>
+  <nav class="topbar">
+    <div class="container topbar-content">
+      <div class="brand">Ninho</div>
+      <div class="topbar-links">
+        <a href="#trimestres">Gestação</a>
+        <a href="#primeiros-anos">Primeiros anos</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#faq">Dúvidas</a>
+        <a class="btn btn-outline small" href="#cta">Criar conta</a>
+      </div>
+    </div>
+  </nav>
 
-  <!-- ===========================
-       BLOCO 1: ABERTURA (HERÓI)
-       =========================== -->
-  <section class="hero-home">
-    <div class="hero-background"></div>
-    <div class="hero-content">
-      <div class="container">
-	   <!-- LINHA ADICIONADA ABAIXO -->
-      <p class="hero-kicker">Dra. Vanessa Zaidan Silveira</p>
-        <h1>Cuidado, precisão e segurança em cirurgia bucomaxilofacial.</h1>
-        <p class="subtitle">Harmonizando função e estética para transformar sorrisos e vidas.</p>
-        <div class="cta-buttons">
-          <a href="#contato" class="btn btn-primary">Agendar Avaliação</a>
-          <a href="#tratamentos" class="btn btn-secondary">Conhecer Tratamentos</a>
+  <header class="hero">
+    <div class="hero-content container">
+      <div class="hero-text">
+        <p class="kicker">Do positivo aos dois anos</p>
+        <h1>Ninho, o aplicativo que acompanha você em cada fase da maternidade.</h1>
+        <p class="subtitle">Planeje, registre e receba orientações confiáveis — da descoberta da gravidez até o segundo aniversário do seu bebê.</p>
+        <div class="cta-group">
+          <a class="btn btn-primary" href="#trimestres">Começar agora</a>
+          <a class="btn btn-outline" href="#recursos">Ver recursos</a>
+        </div>
+        <div class="hero-badges">
+          <span>Planos semanais personalizados</span>
+          <span>Checklist interativo</span>
+          <span>Biblioteca de especialistas</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <p class="card-title">Linha do tempo da gestação</p>
+        <ul class="timeline">
+          <li><span>1º trimestre</span> Cuidados básicos, exames iniciais e bem-estar emocional.</li>
+          <li><span>2º trimestre</span> Montando o enxoval, preparando o parto e atividade física segura.</li>
+          <li><span>3º trimestre</span> Plano de parto, mala da maternidade e rede de apoio pronta.</li>
+        </ul>
+        <div class="mini-cta">Receba lembretes semanais direto no app.</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" id="trimestres">
+    <div class="container">
+      <div class="section-header">
+        <p class="kicker">Gravidez guiada</p>
+        <h2>Trilhas práticas para cada trimestre</h2>
+        <p class="section-subtitle">Conteúdos curtos, listas de verificação e alertas de saúde para você avançar com confiança.</p>
+      </div>
+      <div class="grid three">
+        <article class="card">
+          <h3>Primeiro trimestre</h3>
+          <ul class="bullet-list">
+            <li>Checklist de exames essenciais e consultas.</li>
+            <li>Nutrição segura e controle de enjoos.</li>
+            <li>Meditações rápidas para reduzir a ansiedade.</li>
+          </ul>
+          <a class="link" href="#">Ver plano completo →</a>
+        </article>
+        <article class="card">
+          <h3>Segundo trimestre</h3>
+          <ul class="bullet-list">
+            <li>Guia de movimentos e alongamentos aprovados.</li>
+            <li>Enxoval inteligente com alertas de prioridade.</li>
+            <li>Diário de chutes e crescimento.</li>
+          </ul>
+          <a class="link" href="#">Ver plano completo →</a>
+        </article>
+        <article class="card">
+          <h3>Terceiro trimestre</h3>
+          <ul class="bullet-list">
+            <li>Preparação para trabalho de parto e sinal de alerta.</li>
+            <li>Mala da maternidade com lembrete de compras.</li>
+            <li>Checklist de rede de apoio e divisão de tarefas.</li>
+          </ul>
+          <a class="link" href="#">Ver plano completo →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section highlight" id="primeiros-anos">
+    <div class="container">
+      <div class="section-header">
+        <p class="kicker">Primeiros anos</p>
+        <h2>Do recém-nascido ao segundo aniversário</h2>
+        <p class="section-subtitle">Rotinas, marcos de desenvolvimento e suporte para cada fase.</p>
+      </div>
+      <div class="grid two">
+        <article class="card soft">
+          <h3>0 - 12 meses</h3>
+          <ul class="bullet-list">
+            <li>Monitor de sono com registros simples.</li>
+            <li>Amamentação e introdução alimentar com cardápios semanais.</li>
+            <li>Marcos motores e cognitivos com alertas para consultas.</li>
+          </ul>
+          <div class="tag">Ajuste automático por idade do bebê.</div>
+        </article>
+        <article class="card soft">
+          <h3>12 - 24 meses</h3>
+          <ul class="bullet-list">
+            <li>Desfralde, rotina de fala e brincadeiras sensoriais.</li>
+            <li>Planejador de vacinas e consultas de acompanhamento.</li>
+            <li>Relatórios mensais para compartilhar com pediatra e cuidadores.</li>
+          </ul>
+          <div class="tag">Conteúdos aprovados por especialistas.</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="como-funciona">
+    <div class="container">
+      <div class="section-header">
+        <p class="kicker">Como o app ajuda</p>
+        <h2>Cuidados contínuos para mãe e bebê</h2>
+        <p class="section-subtitle">Planos guiados, lembretes e orientações curtas, feitos para o ritmo corrido da maternidade.</p>
+      </div>
+      <div class="grid three steps">
+        <article class="card step">
+          <div class="step-number">1</div>
+          <h3>Personalize sua linha do tempo</h3>
+          <p>Informe semana da gestação ou idade do bebê para receber trilhas e tarefas adaptadas.</p>
+        </article>
+        <article class="card step">
+          <div class="step-number">2</div>
+          <h3>Receba lembretes</h3>
+          <p>Alertas de consultas, vacinas, compras e autocuidado chegam no momento certo para você.</p>
+        </article>
+        <article class="card step">
+          <div class="step-number">3</div>
+          <h3>Compartilhe com a rede</h3>
+          <p>Convide parceiros e familiares para dividir tarefas, acompanhar rotinas e apoiar de verdade.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="recursos">
+    <div class="container">
+      <div class="section-header">
+        <p class="kicker">Ferramentas práticas</p>
+        <h2>O app reúne o que você precisa, em um só lugar</h2>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="icon">🗒️</div>
+          <div>
+            <h3>Checklists inteligentes</h3>
+            <p>Listas dinâmicas para exames, enxoval, mala da maternidade e rotinas do bebê.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="icon">⏰</div>
+          <div>
+            <h3>Lembretes automáticos</h3>
+            <p>Notificações por etapa: consultas, vacinas, suplementação e marcos de desenvolvimento.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="icon">📔</div>
+          <div>
+            <h3>Diário afetivo</h3>
+            <p>Registre fotos, notas de humor e conquistas para acompanhar a evolução do seu bebê.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="icon">🤝</div>
+          <div>
+            <h3>Rede de apoio</h3>
+            <p>Convide parceiros e familiares para receber tarefas, lembretes e orientações alinhadas.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="icon">🎧</div>
+          <div>
+            <h3>Conteúdos guiados</h3>
+            <p>Áudios curtos de especialistas sobre sono, amamentação, autocuidado e retorno ao trabalho.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="icon">📊</div>
+          <div>
+            <h3>Visão geral da saúde</h3>
+            <p>Resumo semanal com peso, altura, vacinas e hábitos, pronto para compartilhar com a pediatra.</p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-
-<!-- ===========================
-     BLOCO 2: APRESENTAÇÃO
-     =========================== -->
-<section class="presentation-block">
-  <div class="container">
-    <div class="grid-container">
-      
-      <!-- Coluna da Imagem -->
-      <div class="image-column">
-       <img src="WhatsApp Image 2025-09-25 at 10.44.46.jpeg" alt="Dra. Vanessa Zaidan Silveira sorrindo enquanto escreve, em seu consultório.">
+  <section class="section plans" id="planos">
+    <div class="container">
+      <div class="section-header">
+        <p class="kicker">Planos</p>
+        <h2>Escolha a forma de começar</h2>
+        <p class="section-subtitle">Você pode experimentar o app gratuitamente e evoluir para mais recursos quando quiser.</p>
       </div>
-
-      <!-- Coluna do Texto -->
-      <div class="text-column">
-        <p class="kicker">BEM-VINDO(A ) AO MEU CONSULTÓRIO</p>
-        <h2>Cuidado que vai além da técnica.</h2>
-        <p>Acredito que a excelência em cirurgia bucomaxilofacial nasce da união entre conhecimento técnico aprofundado e um cuidado genuinamente humano. Cada paciente traz uma história única e, para mim, o mais importante é ouvir e entender suas necessidades e anseios.</p>
-        <p>Meu compromisso é oferecer um tratamento seguro, baseado em planejamento detalhado e nas mais modernas práticas, sempre com o objetivo de restaurar não apenas a função e a estética, mas também a confiança e a qualidade de vida.</p>
-        <a href="/sobre" class="btn-link">Conheça minha trajetória &rarr;</a>
+      <div class="grid two plan-grid">
+        <article class="card plan">
+          <div class="plan-badge">Popular</div>
+          <h3>Essencial</h3>
+          <p class="plan-price">R$0 <span>/ mês</span></p>
+          <ul class="bullet-list">
+            <li>Trilhas semana a semana</li>
+            <li>Checklists interativos</li>
+            <li>Alertas de consultas e vacinas</li>
+            <li>Diário afetivo com fotos</li>
+          </ul>
+          <a class="btn btn-primary full" href="#cta">Começar grátis</a>
+        </article>
+        <article class="card plan">
+          <div class="plan-badge alt">Completo</div>
+          <h3>Premium</h3>
+          <p class="plan-price">R$19 <span>/ mês</span></p>
+          <ul class="bullet-list">
+            <li>Conteúdos exclusivos de especialistas</li>
+            <li>Compartilhamento com rede de apoio ilimitada</li>
+            <li>Relatórios em PDF para consultas</li>
+            <li>Suporte priorizado no app</li>
+          </ul>
+          <a class="btn btn-outline full" href="#cta">Assinar Premium</a>
+        </article>
       </div>
-
     </div>
-  </div>
-</section>
-<!-- ===========================
-     BLOCO 3: SERVIÇOS PRINCIPAIS
-     =========================== -->
-<section class="services-block" id="tratamentos">
-  <div class="container">
-    
-    <!-- Cabeçalho da Seção -->
-    <div class="section-header">
-      <p class="kicker">TRATAMENTOS OFERECIDOS</p>
-      <h2>Soluções completas para sua saúde e bem-estar.</h2>
-      <p>Procedimentos realizados com planejamento individualizado, tecnologia de ponta e foco na sua segurança e conforto.</p>
+  </section>
+
+  <section class="section testimonials" id="comunidade">
+    <div class="container">
+      <div class="section-header">
+        <p class="kicker">Comunidade segura</p>
+        <h2>Histórias reais de mães que usam o Ninho</h2>
+      </div>
+      <div class="grid two">
+        <blockquote class="testimonial">
+          <p>“Os lembretes de exames e o checklist da mala da maternidade salvaram meu terceiro trimestre. Tudo ficou organizado.”</p>
+          <cite>Juliana, mãe do Bento</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>“Uso o diário de sono e compartilho o relatório com a pediatra. Me senti apoiada e segura no primeiro ano do meu filho.”</p>
+          <cite>Fernanda, mãe da Lara</cite>
+        </blockquote>
+      </div>
     </div>
+  </section>
 
-    <!-- Grid de Cards de Serviços -->
-    <div class="services-grid">
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <p class="kicker">FAQ</p>
+        <h2>Dúvidas frequentes</h2>
+        <p class="section-subtitle">Respostas rápidas para você decidir com segurança.</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>O Ninho é gratuito?</summary>
+          <p>Sim, você pode usar o plano Essencial gratuitamente. O Premium adiciona suporte avançado e mais recursos, mas não é obrigatório.</p>
+        </details>
+        <details>
+          <summary>Posso compartilhar com meu parceiro ou familiares?</summary>
+          <p>Sim, convide quem você quiser para acompanhar lembretes, tarefas e relatórios do bebê.</p>
+        </details>
+        <details>
+          <summary>As orientações são feitas por especialistas?</summary>
+          <p>Todo conteúdo é revisado por uma equipe multidisciplinar, incluindo obstetras, pediatras e psicólogos.</p>
+        </details>
+        <details>
+          <summary>Funciona offline?</summary>
+          <p>Você pode acessar checklists e diário mesmo sem internet. Lembretes e sincronização são atualizados quando a conexão volta.</p>
+        </details>
+      </div>
+    </div>
+  </section>
 
-      <!-- Card 1: Cirurgia Ortognática -->
-      <div class="service-card">
-        <div class="card-icon">
-          <!-- Ícone pode ser adicionado aqui (ex: <img src="...">) -->
+  <section class="section cta" id="cta">
+    <div class="container">
+      <div class="cta-card">
+        <div>
+          <p class="kicker">Pronta para começar?</p>
+          <h2>Baixe o app e personalize seu plano agora</h2>
+          <p class="section-subtitle">Acompanhe a gravidez e os primeiros dois anos do bebê com orientação simples, lembretes e conteúdo validado por especialistas.</p>
         </div>
-        <h3>Cirurgia Ortognática</h3>
-        <p>Correção funcional e estética para o equilíbrio da face, respiração e mordida.</p>
-        <a href="/cirurgia-ortognatica" class="btn-link">Saiba Mais &rarr;</a>
+        <div class="cta-buttons">
+          <a class="btn btn-primary" href="#">Criar conta gratuita</a>
+          <a class="btn btn-outline" href="#">Receber novidades</a>
+        </div>
       </div>
-
-      <!-- Card 2: Extração de Sisos -->
-      <div class="service-card">
-        <div class="card-icon"></div>
-        <h3>Extração de Sisos</h3>
-        <p>Procedimento seguro e confortável para remoção dos dentes do siso, inclusos ou erupcionados.</p>
-        <a href="/extracao-de-sisos" class="btn-link">Saiba Mais &rarr;</a>
-      </div>
-
-      <!-- Card 3: Implantes Dentários -->
-      <div class="service-card">
-        <div class="card-icon"></div>
-        <h3>Implantes Dentários</h3>
-        <p>Soluções para a reposição de dentes perdidos, devolvendo a função mastigatória e a estética do sorriso.</p>
-        <a href="/implantes-dentarios" class="btn-link">Saiba Mais &rarr;</a>
-      </div>
-
-      <!-- Card 4: DTM e Dor Orofacial -->
-      <div class="service-card">
-        <div class="card-icon"></div>
-        <h3>DTM e Dor Orofacial</h3>
-        <p>Diagnóstico e tratamento para disfunções da articulação temporomandibular e dores na região da face.</p>
-        <a href="/dtm-dor-orofacial" class="btn-link">Saiba Mais &rarr;</a>
-      </div>
-
     </div>
-  </div>
-</section>
-<!-- ===========================
-     BLOCO 4: PROVA SOCIAL (DEPOIMENTOS)
-     =========================== -->
-<section class="testimonials-block">
-  <div class="container">
+  </section>
 
-    <!-- Cabeçalho da Seção -->
-    <div class="section-header">
-      <p class="kicker">DEPOIMENTOS</p>
-      <h2>Pacientes que voltaram a sorrir com confiança.</h2>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand">Ninho</div>
+        <p class="footer-text">Apoio prático para cada fase da maternidade, do primeiro positivo aos dois anos do bebê.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#trimestres">Gestação</a>
+        <a href="#primeiros-anos">Primeiros anos</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-links">
+        <a href="#">Política de privacidade</a>
+        <a href="#">Termos de uso</a>
+        <a href="#">Contato</a>
+      </div>
     </div>
-
-    <!-- Grid de Depoimentos -->
-    <div class="testimonials-grid">
-
-      <!-- Depoimento 1 -->
-      <div class="testimonial-card">
-        <p class="testimonial-text">"Fiz a cirurgia ortognática e não poderia estar mais feliz. A Dra. Vanessa e sua equipe foram incríveis, me passaram muita segurança em todas as etapas. O resultado mudou minha vida, tanto na respiração quanto na estética."</p>
-        <p class="testimonial-author">- Maria S., Paciente de Cirurgia Ortognática</p>
-      </div>
-
-      <!-- Depoimento 2 -->
-      <div class="testimonial-card">
-        <p class="testimonial-text">"Tinha muito medo de tirar os sisos, mas o procedimento foi super tranquilo. A Dra. Vanessa tem uma mão muito leve e a recuperação foi ótima, sem dor. Recomendo de olhos fechados!"</p>
-        <p class="testimonial-author">- João P., Paciente de Extração de Siso</p>
-      </div>
-
-      <!-- Depoimento 3 (Opcional) -->
-      <div class="testimonial-card">
-        <p class="testimonial-text">"Desde a primeira consulta, senti que estava no lugar certo. Todo o planejamento foi feito com muito cuidado e o resultado final ficou perfeito. Uma profissional exemplar e muito atenciosa."</p>
-        <p class="testimonial-author">- Ana L., Paciente de Implante</p>
-      </div>
-
-    </div>
-  </div>
-</section>
+  </footer>
 </body>
 </html>
